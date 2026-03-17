@@ -1,0 +1,53 @@
+/* Register page extends the shared auth layout */
+@import './Login.css';
+
+/* Left panel override for register */
+.reg-left {
+  background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85');
+}
+
+/* Register perks list */
+.reg-perks {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.reg-perks li {
+  font-size: 0.95rem;
+  opacity: 0.92;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  padding: 0.5rem 0.8rem;
+  backdrop-filter: blur(4px);
+}
+
+/* Two-column password row */
+.reg-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Taller card for register */
+.reg-card {
+  max-width: 520px;
+}
+
+/* Terms & Conditions link style override */
+.auth-form .auth-check a {
+  color: #E23744;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .reg-row {
+    grid-template-columns: 1fr;
+  }
+}
